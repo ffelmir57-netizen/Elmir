@@ -1,0 +1,6 @@
+{
+  "name": "EAPanel",
+  "description": "Premium gaming sensitivity optimizer, DPI calculator, and interactive custom crosshair mock trainer for battle royale gamers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
